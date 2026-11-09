@@ -2,6 +2,78 @@
 
 [sub_resource type="Animation" id="Animation_0lyxv"]
 resource_name = "Fly"
+length = 0.36666667
+loop_mode = 1
+tracks/0/type = "rotation_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Armature/Skeleton3D:Pupil_R")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0.1237151, 0.7109737, -0.13994774, 0.677957, 0.3, 1, 0.1237151, 0.7109737, -0.13994774, 0.677957)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Armature/Skeleton3D:Pupil_L")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0.24918495, -0.6471538, 0.007005665, 0.7204511, 0.3, 1, 0.24918495, -0.6471538, 0.007005665, 0.7204511)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Armature/Skeleton3D:Wing_L.001")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0.25409037, -0.049248163, -0.18379731, 0.94827807, 0.10000001, 1, -0.17890601, 0.03467611, -0.18709463, 0.96529055, 0.16666667, 1, -0.49086475, 0.0951406, -0.16478802, 0.8502029, 0.20000002, 1, -0.49086475, 0.0951406, -0.16478802, 0.8502029, 0.23333335, 1, -0.2540903, 0.04924852, -0.18379724, 0.94827807, 0.26666668, 1, 0.3155667, -0.061163653, -0.18018284, 0.9296294)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Armature/Skeleton3D:Wing_R.001")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0.25409025, 0.049248483, 0.18379723, 0.94827807, 0.10000001, 1, -0.17890616, -0.034675784, 0.18709472, 0.96529055, 0.16666667, 1, -0.49086496, -0.09514036, 0.16478823, 0.85020274, 0.20000002, 1, -0.49086496, -0.09514036, 0.16478823, 0.85020274, 0.23333335, 1, -0.25409055, -0.049248192, 0.18379734, 0.948278, 0.26666668, 1, 0.3155665, 0.06116395, 0.18018268, 0.9296295)
+tracks/4/type = "rotation_3d"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Armature/Skeleton3D:Wing_L.002")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0.25716773, 0.029190805, 0.10894157, 0.95976263, 0.10000001, 1, 0.49680987, 0.056392334, 0.09767435, 0.8604996, 0.16666667, 1, -0.26489338, -0.07439701, 0.1465497, 0.9501683, 0.23333335, 1, -0.31938848, -0.036253422, 0.10679913, 0.9408882, 0.26666668, 1, -0.46838894, -0.053166248, 0.099467106, 0.8762942)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Armature/Skeleton3D:Wing_R.002")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0.25716773, -0.0291908, -0.10894151, 0.9597627, 0.10000001, 1, 0.4968099, -0.05639229, -0.09767427, 0.8604996, 0.16666667, 1, -0.25716764, 0.02919084, -0.10894153, 0.95976275, 0.23333335, 1, -0.31938857, 0.036253422, -0.106799096, 0.94088817, 0.26666668, 1, -0.4683891, 0.05316629, -0.09946709, 0.8762941)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Armature/Skeleton3D:Wing_R.003")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0.12995315, -0.01221842, -0.09280794, 0.9870915, 0.10000001, 1, 0.25768274, -0.024227763, -0.09041913, 0.96168447, 0.13333334, 1, 0.12995331, -0.012218419, -0.092807926, 0.9870915, 0.16666667, 1, -0.12995297, 0.012218398, -0.09280792, 0.98709154, 0.23333335, 1, -0.06511597, 0.0061223013, -0.09340834, 0.9934774, 0.26666668, 1, -0.22607939, 0.02125634, -0.09116343, 0.9696007)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Armature/Skeleton3D:Wing_L.003")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 0.12995309, 0.012218399, 0.09280794, 0.9870915, 0.10000001, 1, 0.2576826, 0.02422773, 0.09041911, 0.9616845, 0.13333334, 1, 0.1299531, 0.01221839, 0.09280791, 0.9870915, 0.16666667, 1, -0.129953, -0.012218409, 0.09280792, 0.9870915, 0.23333335, 1, -0.065115914, -0.0061223037, 0.09340835, 0.9934774, 0.26666668, 1, -0.22607918, -0.021256339, 0.091163434, 0.96960074)
+tracks/8/type = "rotation_3d"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Armature/Skeleton3D:Wing_L.004")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = PackedFloat32Array(0, 1, 0.13052593, 0.00028262168, 0.0021467241, 0.99144256, 0.10000001, 1, 0.13052584, 0.00028262485, 0.0021467211, 0.99144256, 0.13333334, 1, 0.32143873, 0.00069599744, 0.0020503423, 0.9469279, 0.16666667, 1, 4.4591847e-10, -2.2568915e-14, 0.0021652528, 0.9999977, 0.23333335, 1, -0.19508989, -0.00042242117, 0.002123645, 0.980783, 0.3, 1, -0.29028407, -0.000628531, 0.0020720144, 0.9569381)
+tracks/9/type = "rotation_3d"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Armature/Skeleton3D:Wing_R.004")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = PackedFloat32Array(0, 1, 0.1305259, -0.0002826162, -0.0021467402, 0.99144256, 0.10000001, 1, 0.13052593, -0.00028261787, -0.0021467379, 0.99144256, 0.13333334, 1, 0.32143864, -0.0006960059, -0.0020503446, 0.9469279, 0.16666667, 1, 2.3463312e-10, 4.620274e-13, -0.0021652456, 0.9999977, 0.23333335, 1, -0.19509003, 0.00042241646, -0.002123648, 0.980783, 0.3, 1, -0.29028428, 0.00062855013, -0.0020720244, 0.956938)
 
 [sub_resource type="Animation" id="Animation_0uomi"]
 resource_name = "Idle"
@@ -322,6 +394,20 @@ tracks/18/keys = {
 "update": 0,
 "values": [0.0]
 }
+tracks/19/type = "rotation_3d"
+tracks/19/imported = false
+tracks/19/enabled = true
+tracks/19/path = NodePath("Armature/Skeleton3D:Pupil_R")
+tracks/19/interp = 1
+tracks/19/loop_wrap = true
+tracks/19/keys = PackedFloat32Array(0, 1, -0.097377285, 0.7186962, 0.09243739, 0.6822381)
+tracks/20/type = "rotation_3d"
+tracks/20/imported = false
+tracks/20/enabled = true
+tracks/20/path = NodePath("Armature/Skeleton3D:Pupil_L")
+tracks/20/interp = 1
+tracks/20/loop_wrap = true
+tracks/20/keys = PackedFloat32Array(0, 1, -0.097377144, -0.71869636, -0.09243752, 0.6822379)
 
 [resource]
 _data = {
