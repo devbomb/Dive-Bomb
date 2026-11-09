@@ -123,6 +123,13 @@ tracks/16/path = NodePath("Armature/Skeleton3D:Head_2")
 tracks/16/interp = 1
 tracks/16/loop_wrap = true
 tracks/16/keys = PackedFloat32Array(0, 1, -0.35346422, 0, -8.427237e-08, 0.93544805, 0.10000001, 1, -0.25952616, -8.307556e-09, -8.386189e-08, 0.9657361, 0.13333334, 1, -0.2771266, -6.7740347e-09, -8.3999666e-08, 0.96083343, 0.2, 1, -0.4360994, 7.573259e-09, -8.3931376e-08, 0.8998985, 0.26666668, 1, -0.4707457, 1.0829645e-08, -8.357361e-08, 0.88226897, 0.33333334, 1, -0.35346422, 0, -8.427237e-08, 0.93544805)
+tracks/17/type = "rotation_3d"
+tracks/17/imported = false
+tracks/17/enabled = true
+tracks/17/path = NodePath("Armature/Skeleton3D:Jaw")
+tracks/17/interp = 1
+tracks/17/loop_wrap = true
+tracks/17/keys = PackedFloat32Array(0, 1, -0.28012294, 2.4980951e-14, -6.6786484e-08, 0.95996416, 0.06666667, 1, -0.49323186, 1.5347998e-08, -6.499904e-08, 0.8698979, 0.13333334, 1, -0.71050817, 3.238767e-08, -5.8407835e-08, 0.703689, 0.20000002, 1, -0.28012294, 2.4980951e-14, -6.6786484e-08, 0.95996416)
 
 [sub_resource type="Animation" id="Animation_0uomi"]
 resource_name = "Idle"
@@ -464,6 +471,13 @@ tracks/21/path = NodePath("Armature/Skeleton3D:Root")
 tracks/21/interp = 1
 tracks/21/loop_wrap = true
 tracks/21/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/22/type = "rotation_3d"
+tracks/22/imported = false
+tracks/22/enabled = true
+tracks/22/path = NodePath("Armature/Skeleton3D:Jaw")
+tracks/22/interp = 1
+tracks/22/loop_wrap = true
+tracks/22/keys = PackedFloat32Array(0, 1, -0.28012294, 2.4980951e-14, -6.6786484e-08, 0.95996416)
 
 [resource]
 _data = {
