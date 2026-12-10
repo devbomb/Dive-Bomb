@@ -70,7 +70,7 @@ radius = 0.4
 [node name="BirdModel" parent="Model" unique_id=1481782446 instance=ExtResource("2_ni8ar")]
 transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
 
-[node name="Skeleton3D" parent="Model/BirdModel/Armature" parent_id_path=PackedInt32Array(1481782446, 1472759457) index="0" unique_id=424571359]
+[node name="Skeleton3D" parent="Model/BirdModel/Armature" parent_id_path=PackedInt32Array(1481782446, 361283321) index="0" unique_id=1171535515]
 bones/0/rotation = Quaternion(-2.98023e-08, 0, 0, 1)
 bones/1/rotation = Quaternion(0.11494696, 0, 0, 0.9933716)
 bones/2/rotation = Quaternion(-0.10365295, 0, 0, 0.9946135)

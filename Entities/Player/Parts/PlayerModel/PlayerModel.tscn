@@ -100,7 +100,6 @@ FixedFps = 60
 ProcessMaterial = SubResource("ParticleProcessMaterial_2e14a")
 
 [node name="LeftHandBone" type="BoneAttachment3D" parent="." unique_id=1146847860]
-transform = Transform3D(0.058325954, -0.9729878, -0.22336686, -0.012965944, -0.2244671, 0.97439504, -0.99821275, -0.05393632, -0.025707886, -0.55403566, 0.89792967, -0.036500677)
 bone_name = "Hand_L"
 bone_idx = 24
 use_external_skeleton = true
@@ -110,7 +109,6 @@ external_skeleton = NodePath("../KennifiedPlayerModel/Armature/Skeleton3D")
 transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0.282762, -1.11759e-09)
 
 [node name="RightHandBone" type="BoneAttachment3D" parent="." unique_id=302861940]
-transform = Transform3D(0.058325954, 0.9729878, 0.22336686, 0.012965944, -0.2244671, 0.97439504, 0.99821275, -0.05393632, -0.025707886, 0.55403566, 0.89792967, -0.036500677)
 bone_name = "Hand_R"
 bone_idx = 33
 use_external_skeleton = true
