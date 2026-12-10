@@ -23,6 +23,7 @@
 [sub_resource type="SystemFont" id="SystemFont_h6pxy"]
 font_names = PackedStringArray("Monospace")
 font_weight = 600
+subpixel_positioning = 0
 
 [sub_resource type="Theme" id="Theme_e34i1"]
 default_font = SubResource("SystemFont_h6pxy")
