@@ -167,5 +167,4 @@ mesh = SubResource("PlaneMesh_u6aji")
 [node name="HissSfx" type="AudioStreamPlayer3D" parent="." unique_id=1070960665]
 stream = ExtResource("4_q585p")
 autoplay = true
-stream_paused = true
 bus = &"Sfx"

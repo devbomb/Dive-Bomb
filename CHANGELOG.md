@@ -7,7 +7,7 @@
 
 ## Determinism
 * **Fixed:** Whenever the game needs to wait for an animation to finish, it will
-    now do so by counting the number of "ticks" that have occurred since it 
+    now do so by counting the number of "ticks" that have occurred since it
     started, instead of directly asking the animation player if it's done.
     * **A word on determinism**: It is common for modern games to behave
         slightly differently depending on your framerate.  EG: jumping
@@ -27,7 +27,7 @@
         there is 1 tick every other frame(with linear interpolation to ensure
         it still looks smooth).  And if you have a _weird_ framerate, like 41 fps,
         then there will be 1 tick on some frames and 2 ticks on others.
-        
+
         Animation players, however, exist completely outside this "tick" system.
         Every frame, they measure how much time passed since the last frame, and
         then skip the animation forward by that amount.  Before this patch, Dive
@@ -72,11 +72,15 @@
 
 
 ## Misc
+* **Changed:** Updated to Godot 4.8.  You shouldn't notice anything from this,
+    but it lets me do cool new things in the future!
+
 * **Changed:** When detecting the player, enemies now require line-of-sight to
     the player's _center_, instead of to the player's _feet_.
 
 * **Fixed:** Fixed a camera "twitch" that would occur during the time trial
     results sequence.
+
 
 # [0.0.4]
 ## Save files
