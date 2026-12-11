@@ -226,6 +226,15 @@ namespace FastDragon
 
                 _velocity += Vector3.Down * Gravity * delta;
 
+                // Don't do any collision checking if we're still moving upward.
+                // That way, the "pop up" won't be skipped if the gem starts out
+                // already on the floor.
+                if (_velocity.Y > 0)
+                {
+                    Self.GlobalPosition += _velocity * delta;
+                    return;
+                }
+
                 var collider = MoveAndCollide(_velocity * delta);
                 if (collider != null)
                 {
