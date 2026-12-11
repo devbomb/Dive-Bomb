@@ -111,7 +111,7 @@ namespace FastDragon
                 return;
             }
 
-            ChangeState<Revealed>();
+            ChangeState<Revealing>();
         }
 
         public void StartHomingIn()
@@ -208,41 +208,31 @@ namespace FastDragon
             }
         }
 
-        private class Revealed : GemState
+        private class Revealing : GemState
         {
-            public override bool CanEnqueue => _touchedGround;
             public override bool CanBePointedTo => true;
             public override bool CanCollect => true;
 
             private Vector3 _velocity;
-            private bool _touchedGround;
 
             public override void OnStateEntered()
             {
-                _touchedGround = false;
-
-                if (Self.StartHidden)
-                {
-                    _velocity = Vector3.Up * RevealJumpVelocity;
-                }
+                _velocity = Vector3.Up * RevealJumpVelocity;
             }
 
             public override void _PhysicsProcess(double deltaD)
             {
                 float delta = (float)deltaD;
 
-                if (!_touchedGround)
+                _velocity += Vector3.Down * Gravity * delta;
+
+                var collider = MoveAndCollide(_velocity * delta);
+                if (collider != null)
                 {
-                    _velocity += Vector3.Down * Gravity * delta;
+                    _velocity = Vector3.Zero;
 
-                    var collider = MoveAndCollide(_velocity * delta);
-                    if (collider != null)
-                    {
-                        _velocity = Vector3.Zero;
-
-                        if (collider is StaticBody3D)
-                            _touchedGround = true;
-                    }
+                    if (collider is StaticBody3D)
+                        ChangeState<Revealed>();
                 }
             }
 
@@ -257,6 +247,13 @@ namespace FastDragon
 
                 return Self._raycast.GetCollider();
             }
+        }
+
+        private class Revealed : GemState
+        {
+            public override bool CanEnqueue => true;
+            public override bool CanBePointedTo => true;
+            public override bool CanCollect => true;
         }
 
         private class Homing : GemState
