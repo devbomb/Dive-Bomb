@@ -7,6 +7,7 @@ namespace FastDragon
     {
         public const float HomeInOnRevealRadius = 2f;
         public const float HomingDuration = 0.5f;
+        public const float FloorSnapDistance = 3;
         public const float RevealJumpVelocity = 10;
         public const float Gravity = 30;
 
@@ -263,6 +264,17 @@ namespace FastDragon
             public override bool CanEnqueue => true;
             public override bool CanBePointedTo => true;
             public override bool CanCollect => true;
+
+            public override void OnStateEntered()
+            {
+                // Snap to the floor when first loading in, to allow for
+                // level designer laziness.
+                Self._raycast.TargetPosition = Vector3.Down * FloorSnapDistance;
+                Self._raycast.ForceRaycastUpdate();
+
+                if (Self._raycast.IsColliding())
+                    Self.GlobalPosition = Self._raycast.GetCollisionPoint();
+            }
         }
 
         private class Homing : GemState
