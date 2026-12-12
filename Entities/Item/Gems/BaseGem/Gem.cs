@@ -7,6 +7,7 @@ namespace FastDragon
     {
         public const float HomeInOnRevealRadius = 2f;
         public const float HomingDuration = 0.5f;
+        public const float FloorSnapDistance = 3;
         public const float RevealJumpVelocity = 10;
         public const float Gravity = 30;
 
@@ -111,7 +112,7 @@ namespace FastDragon
                 return;
             }
 
-            ChangeState<Revealed>();
+            ChangeState<Revealing>();
         }
 
         public void StartHomingIn()
@@ -208,41 +209,40 @@ namespace FastDragon
             }
         }
 
-        private class Revealed : GemState
+        private class Revealing : GemState
         {
-            public override bool CanEnqueue => _touchedGround;
             public override bool CanBePointedTo => true;
             public override bool CanCollect => true;
 
             private Vector3 _velocity;
-            private bool _touchedGround;
 
             public override void OnStateEntered()
             {
-                _touchedGround = false;
-
-                if (Self.StartHidden)
-                {
-                    _velocity = Vector3.Up * RevealJumpVelocity;
-                }
+                _velocity = Vector3.Up * RevealJumpVelocity;
             }
 
             public override void _PhysicsProcess(double deltaD)
             {
                 float delta = (float)deltaD;
 
-                if (!_touchedGround)
+                _velocity += Vector3.Down * Gravity * delta;
+
+                // Don't do any collision checking if we're still moving upward.
+                // That way, the "pop up" won't be skipped if the gem starts out
+                // already on the floor.
+                if (_velocity.Y > 0)
                 {
-                    _velocity += Vector3.Down * Gravity * delta;
+                    Self.GlobalPosition += _velocity * delta;
+                    return;
+                }
 
-                    var collider = MoveAndCollide(_velocity * delta);
-                    if (collider != null)
-                    {
-                        _velocity = Vector3.Zero;
+                var collider = MoveAndCollide(_velocity * delta);
+                if (collider != null)
+                {
+                    _velocity = Vector3.Zero;
 
-                        if (collider is StaticBody3D)
-                            _touchedGround = true;
-                    }
+                    if (collider is StaticBody3D)
+                        ChangeState<Revealed>();
                 }
             }
 
@@ -256,6 +256,24 @@ namespace FastDragon
                     : Self.GlobalPosition + motion;
 
                 return Self._raycast.GetCollider();
+            }
+        }
+
+        private class Revealed : GemState
+        {
+            public override bool CanEnqueue => true;
+            public override bool CanBePointedTo => true;
+            public override bool CanCollect => true;
+
+            public override void OnStateEntered()
+            {
+                // Snap to the floor when first loading in, to allow for
+                // level designer laziness.
+                Self._raycast.TargetPosition = Vector3.Down * FloorSnapDistance;
+                Self._raycast.ForceRaycastUpdate();
+
+                if (Self._raycast.IsColliding())
+                    Self.GlobalPosition = Self._raycast.GetCollisionPoint();
             }
         }
 
